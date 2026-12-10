@@ -1,0 +1,35 @@
+{
+  "name": "Crimson-Night",
+  "bar": {"rgb": "#1d1417", "alpha": 0.6},
+  "tokens": {
+    "surface": "#140e10",
+    "overlay": "#2d1e23",
+    "muted": "#7c636a",
+    "text": "#ede2e5",
+    "accent": "#e65a6b",
+    "accentText": "#140e10",
+    "inactive": "#b89ea6",
+    "hover": "#f09a6e",
+    "red": "#ff5c6c",
+    "clock": "#e5b869",
+    "wifi": "#70c7c2",
+    "bt": "#c68fd4",
+    "audio": "#85c98e"
+  },
+  "kitty": {
+    "ansi": [
+      "#1c1417", "#e65a6b", "#85c98e", "#e5b869",
+      "#7aa2e8", "#c68fd4", "#70c7c2", "#d4c5c9",
+      "#7c636a", "#ff7585", "#9ad9a2", "#f2ca80",
+      "#94b8f5", "#d8a6e3", "#8ad9d4", "#f5edf0"
+    ],
+    "background": "#140e10",
+    "foreground": "#ede2e5",
+    "selection_background": "#3d232b",
+    "url_color": "#70c7c2"
+  },
+  "border": {
+    "active": "#e65a6b",
+    "inactive": "#38262c"
+  }
+}
